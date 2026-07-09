@@ -1,5 +1,5 @@
 import React from 'react'
-
+import { Search } from 'lucide-react';
 const Navbar = () => {
   return (
   <>
@@ -12,7 +12,18 @@ const Navbar = () => {
    
     <div className='w-[1250px] h-[512px] mt-[30px] ml-[96px] rounded-2xl bg-[#C1DCDC] flex flex-col'>
            <div className='w-[512px] h-[128px]'>
-            <h1 className='font-["Poppins"] font-bold text-["72px"]' >Buy your <br/>dream plants</h1>
+            <h1 className="font-['Poppins'] text-[64px] font-extrabold  leading-[64px] text-black w-[512px] mt-[30px] ml-[70px]">
+        Buy your <br />
+        dream plants
+        </h1>
+        <div className='flex flex-row gap-20 ml-[70px] mt-[30px]'>
+            <h1 className='text-[15px]'><span className='text-[40px]'>50+</span><br/> Plant species</h1>
+        <h1 className='text-[15px]'><span className='text-[40px]'>100+</span> <br/>costumers</h1>
+        </div>
+        <div className='bg-white flex items-center  w-[440px] h-[64px] rounded-[20px] mt-[30px] ml-[70px]'>
+            <input placeholder='What are you looking for? ' className='ml-[10px]'/>
+            <Search className='ml-[200px]'/>
+        </div>
            </div>
            {/* <div>
             <img src='flower.jpeg'/>
