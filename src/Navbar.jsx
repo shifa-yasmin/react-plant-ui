@@ -10,8 +10,8 @@ const Navbar = () => {
          <img src='icons.jpeg ' className=' h-8 object-contain'/>
         </div>
    
-    <div className='w-[1250px] h-[512px] mt-[30px] ml-[96px] rounded-2xl bg-[#C1DCDC] flex flex-col'>
-           <div className='w-[512px] h-[128px]'>
+    <div className='w-[1250px] h-[512px] mt-[30px] ml-[96px] rounded-2xl bg-[#C1DCDC] flex flex-row'>
+           <div className='w-1/2 h-[128px]'>
             <h1 className="font-['Poppins'] text-[64px] font-extrabold  leading-[64px] text-black w-[512px] mt-[30px] ml-[70px]">
         Buy your <br />
         dream plants
@@ -25,9 +25,12 @@ const Navbar = () => {
             <Search className='ml-[200px]'/>
         </div>
            </div>
-           {/* <div>
-            <img src='flower.jpeg'/>
-           </div> */}
+           <div className='w-1/2'>
+           <div className=' w-[450px] h-[400px] mt-[112px] bg-[#1E1E1E] rounded-tl-[200px] rounded-tr-[200px] rounded-bl-[200px]'>
+               <img src='plant.png' alt="img"   className='w-[411px] ml-[96px]'/>
+           </div>
+           
+           </div>
     </div>
   </>
 
