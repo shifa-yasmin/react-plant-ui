@@ -26,8 +26,8 @@ const Navbar = () => {
         </div>
            </div>
            <div className='w-1/2'>
-           <div className=' w-[450px] h-[400px] mt-[112px] bg-[#1E1E1E] rounded-tl-[200px] rounded-tr-[200px] rounded-bl-[200px]'>
-               <img src='plant.png' alt="img"   className='w-[411px] ml-[96px]'/>
+           <div className=' w-[450px] h-[400px] mt-[112px] bg-[#1E1E1E] rounded-tl-[200px] rounded-tr-[200px] rounded-bl-[200px] flex justify-center items-end'>
+               <img src='plant.png' alt="img"   className='w-[411px] ml-[20px] '/>
            </div>
            
            </div>
